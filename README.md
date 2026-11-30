@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence project analyzing **128,000+ transactional records** from an Indian Amazon retail dataset. This project demonstrates full-lifecycle data analytics: relational database schema design, SQL data hygiene pipelines, Star Schema modeling, centralized DAX calculations, and executive UI/UX dashboard engineering.
 
-![Executive Dashboard](<Screenshot 123131.png 2026-11-25>)
+![Executive Dashboard](<Screenshot 2026-11-25 123131.png>)
 
 ---
 
